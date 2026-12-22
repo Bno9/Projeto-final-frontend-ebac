@@ -1,0 +1,49 @@
+.secao {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 55px 20px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 35px;
+}
+
+.chamada {
+  color: var(--primaria);
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.secao h2 {
+  margin: 12px 0;
+  font-size: 36px;
+}
+
+.texto,
+.lista a span {
+  color: var(--muted);
+}
+
+.lista a {
+  display: grid;
+  grid-template-columns: 70px 1fr 18px;
+  gap: 10px;
+  align-items: center;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.lista a span,
+.lista a strong {
+  font-size: 13px;
+}
+
+.lista a strong {
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 700px) {
+  .secao {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+}

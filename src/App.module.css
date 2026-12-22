@@ -1,0 +1,64 @@
+.site {
+  min-height: 100vh;
+}
+
+.header,
+.rodape {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--line);
+}
+
+.marca {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.marca span {
+  color: var(--primaria);
+}
+
+.navegacao {
+  display: flex;
+  gap: 20px;
+}
+
+.navegacao a,
+.botaoContato,
+.rodape {
+  font-size: 13px;
+}
+
+.navegacao a[aria-current='location'] {
+  color: var(--primaria);
+  font-weight: bold;
+}
+
+.rodape {
+  border-top: 1px solid var(--line);
+  border-bottom: 0;
+  color: var(--muted);
+}
+
+@media (max-width: 600px) {
+  .header {
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  .navegacao {
+    order: 3;
+    width: 100%;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .rodape {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+}

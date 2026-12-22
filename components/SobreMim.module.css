@@ -1,0 +1,74 @@
+.apresentacao {
+  max-width: 1000px;
+  min-height: 420px;
+  margin: 0 auto;
+  padding: 60px 20px;
+}
+
+.texto {
+  max-width: 620px;
+}
+
+.disponibilidade {
+  color: var(--primaria);
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.texto h1 {
+  margin: 18px 0;
+  font-size: 64px;
+  line-height: 1;
+}
+
+.texto h1 em {
+  color: var(--primaria);
+  font-style: normal;
+}
+
+.funcao {
+  font-size: 18px;
+}
+
+.descricao,
+.informacoes {
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.acoes,
+.informacoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.acoes {
+  margin: 24px 0;
+}
+
+.botaoPrincipal {
+  padding: 12px 16px;
+  border-radius: 5px;
+  background: var(--primaria);
+  color: white;
+}
+
+.botaoSecundario {
+  padding: 12px 0;
+}
+
+.informacoes {
+  font-size: 12px;
+}
+
+@media (max-width: 700px) {
+  .apresentacao {
+    min-height: 0;
+    padding: 50px 20px;
+  }
+
+  .texto h1 {
+    font-size: 52px;
+  }
+}
