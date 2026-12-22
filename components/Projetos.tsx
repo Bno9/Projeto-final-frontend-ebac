@@ -8,7 +8,7 @@ const projetos = [
     link: 'https://github.com/Bno9/micro-frontend-restaurante',
     tecnologias: ['React', 'Module Federation'],
     tipo: 'cardapio',
-    imagem: '../imagens/microfrontend.png'
+    imagem: '../public/imagens/microfrontend.png'
   },
   {
     titulo: 'PWA',
@@ -16,7 +16,7 @@ const projetos = [
     link: 'https://github.com/Bno9/PWA-EBAC',
     tecnologias: ['React', 'PWA/Manifest.json', 'Lighthouse'],
     tipo: 'pwa',
-    imagem: '../imagens/pwa.png'
+    imagem: '../public/imagens/pwa.png'
   },
   {
     titulo: 'Blog Next.js',
@@ -24,7 +24,7 @@ const projetos = [
     link: 'https://github.com/Bno9/blog-next.js',
     tecnologias: ['Next.js', 'React', 'App Router', 'Typescript'],
     tipo: 'blog',
-    imagem: '../imagens/blog-nextjs.png'
+    imagem: '../public/imagens/blog-nextjs.png'
   },
 ]
 
