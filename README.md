@@ -25,4 +25,4 @@ npm run preview
 
 ## Publicação
 
-https://projeto-final-frontend-ebac1.vercel.app/
+https://projeto-final-frontend-ebac2.vercel.app/
