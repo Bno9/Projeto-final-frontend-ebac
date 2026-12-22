@@ -8,7 +8,7 @@ const projetos = [
     link: 'https://github.com/Bno9/micro-frontend-restaurante',
     tecnologias: ['React', 'Module Federation'],
     tipo: 'cardapio',
-    imagem: '/imagens/microfrontend.png'
+    imagem: '../imagens/microfrontend.png'
   },
   {
     titulo: 'PWA',
@@ -16,7 +16,7 @@ const projetos = [
     link: 'https://github.com/Bno9/PWA-EBAC',
     tecnologias: ['React', 'PWA/Manifest.json', 'Lighthouse'],
     tipo: 'pwa',
-    imagem: '/imagens/pwa.png'
+    imagem: '../imagens/pwa.png'
   },
   {
     titulo: 'Blog Next.js',
@@ -24,7 +24,7 @@ const projetos = [
     link: 'https://github.com/Bno9/blog-next.js',
     tecnologias: ['Next.js', 'React', 'App Router', 'Typescript'],
     tipo: 'blog',
-    imagem: '/imagens/blog-nextjs.png'
+    imagem: '../imagens/blog-nextjs.png'
   },
 ]
 
@@ -36,9 +36,14 @@ export default function Projetos() {
       <div className={styles.lista}>
         {projetos.map((projeto) => (
           <article key={projeto.titulo} className={styles.cartao}>
-            <div className={`${styles.imagem} ${styles[projeto.tipo]}`} aria-label={`Prévia visual de ${projeto.titulo}`}>
+            <ActionLink
+              className={`${styles.imagem} ${styles[projeto.tipo]}`}
+              href={projeto.link}
+              external
+              aria-label={`Abrir repositório GitHub: ${projeto.titulo}`}
+            >
               <img src={projeto.imagem} alt={`Captura de tela do projeto ${projeto.titulo}`} />
-            </div>
+            </ActionLink>
             <div className={styles.conteudo}>
               <h3>{projeto.titulo}</h3>
               <p>{projeto.descricao}</p>

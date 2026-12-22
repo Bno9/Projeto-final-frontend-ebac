@@ -36,6 +36,18 @@
   flex-direction: column;
   justify-content: space-between;
   white-space: pre-line;
+  color: inherit;
+  transition: filter 160ms ease;
+}
+
+.imagem:hover {
+  color: inherit;
+  filter: brightness(0.94);
+}
+
+.imagem:focus-visible {
+  outline: 3px solid var(--primaria);
+  outline-offset: 3px;
 }
 
 .imagem img {

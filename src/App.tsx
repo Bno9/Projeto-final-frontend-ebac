@@ -12,6 +12,7 @@ const links = [
   { id: 'contato', texto: 'Contato' },
 ]
 const sectionIds = links.map((link) => link.id)
+const currentYear = new Date().getFullYear()
 
 export default function App() {
   const activeSection = useActiveSection(sectionIds)
@@ -36,7 +37,7 @@ export default function App() {
         <Contato />
       </main>
       <footer className={estilos.rodape}>
-        <span>© {new Date().getFullYear()} Breno</span>
+        <span>© {currentYear} Breno</span>
         <a href="#sobre-mim">Voltar ao topo ↑</a>
       </footer>
     </div>
