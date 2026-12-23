@@ -13,7 +13,7 @@ export default function useActiveSection(sectionIds: string[]) {
     const atualizarSecaoAtiva = (id: string) => setActiveSection(id)
 
     const chegouAoFimDaPagina = () =>
-        window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2
+      window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2
 
     const observarRolagem = () => {
       const chegouAoFim = chegouAoFimDaPagina()
