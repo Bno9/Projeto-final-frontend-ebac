@@ -3,7 +3,8 @@ import estilos from './SobreMim.module.css'
 export default function SobreMim() {
   return (
     <section id="sobre-mim" className={estilos.apresentacao}>
-      <div className={estilos.texto}>
+      <div className={estilos.conteudo}>
+        <div className={estilos.texto}>
         <p className={estilos.disponibilidade}>DISPONÍVEL PARA OPORTUNIDADES</p>
         <h1>Olá, eu sou<br />Breno</h1>
         <p className={estilos.funcao}>Desenvolvedor <strong>Front-end</strong> em evolução.</p>
@@ -17,6 +18,10 @@ export default function SobreMim() {
         <div className={estilos.informacoes}>
           <span>São Paulo, Brasil</span>
           <a href="mailto:breno_live2002@hotmail.com">breno_live2002@hotmail.com</a>
+        </div>
+        </div>
+        <div className={estilos.fotoPlaceholder}>
+          <img src="/imagens/foto.png" alt="Foto de perfil de Breno" />
         </div>
       </div>
     </section>

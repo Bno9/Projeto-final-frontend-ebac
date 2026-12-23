@@ -1,6 +1,5 @@
 import { useEffect, useState } from 'react'
 
-/** Tracks the section closest to the top of the viewport for the site navigation. */
 export default function useActiveSection(sectionIds: string[]) {
   const [activeSection, setActiveSection] = useState(sectionIds[0] ?? '')
 
@@ -11,19 +10,41 @@ export default function useActiveSection(sectionIds: string[]) {
 
     if (!sections.length) return
 
+    const atualizarSecaoAtiva = (id: string) => setActiveSection(id)
+
+    const chegouAoFimDaPagina = () =>
+        window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2
+
+    const observarRolagem = () => {
+      const chegouAoFim = chegouAoFimDaPagina()
+
+      if (chegouAoFim) atualizarSecaoAtiva(sectionIds[sectionIds.length - 1] ?? '')
+    }
+
     const observer = new IntersectionObserver(
       (entries) => {
-        const visibleSections = entries
+        if (chegouAoFimDaPagina()) {
+          atualizarSecaoAtiva(sectionIds[sectionIds.length - 1] ?? '')
+          return
+        }
+
+        const secoesVisiveis = entries
           .filter((entry) => entry.isIntersecting)
           .sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top)
 
-        if (visibleSections[0]) setActiveSection(visibleSections[0].target.id)
+        if (secoesVisiveis[0]) atualizarSecaoAtiva(secoesVisiveis[0].target.id)
       },
       { rootMargin: '-20% 0px -65% 0px', threshold: 0 },
     )
 
     sections.forEach((section) => observer.observe(section))
-    return () => observer.disconnect()
+    window.addEventListener('scroll', observarRolagem, { passive: true })
+    observarRolagem()
+
+    return () => {
+      observer.disconnect()
+      window.removeEventListener('scroll', observarRolagem)
+    }
   }, [sectionIds])
 
   return activeSection

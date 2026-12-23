@@ -4,11 +4,16 @@ Portfólio pessoal feito com React, TypeScript, Vite e CSS Modules. Apresento me
 
 ## Executar localmente
 
+Clone o repositório e entre na pasta criada pelo Git:
+
 ```bash
-cd my-app
+git clone https://github.com/Bno9/Projeto-final-frontend-ebac.git
+cd Projeto-final-frontend-ebac
 npm install
 npm run dev
 ```
+
+O Vite exibirá no terminal o endereço local para abrir no navegador.
 
 Para gerar a versão de produção:
 
